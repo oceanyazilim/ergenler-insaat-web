@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem *)",
+      "Bash(node tools/generate.js)",
+      "Bash(python -m http.server 8088)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:8088/index.html)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" \"http://localhost:8088/assets/logo/logo-white-ergenler.png\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" \"http://localhost:8088/assets/img/Bodrum%20g%C3%BCm%C3%BC%C5%9Fl%C3%BCk%20vernus%20villalar%C4%B1/1.jpeg\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" \"http://localhost:8088/assets/img/Balıkesir şişecam üretim tesisi/1.jpeg\")",
+      "Bash(git --version)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}

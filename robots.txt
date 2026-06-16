@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.ergenlerinsaatyapi.com/sitemap.xml
